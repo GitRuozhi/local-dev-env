@@ -1,0 +1,10 @@
+# Generated per-machine local profiles (never commit personal machine facts!)
+DEV_ENVIRONMENT.md
+local/
+*.local.md
+*.snapshot.json
+*.snapshot.txt
+*.log
+.env
+.DS_Store
+Thumbs.db

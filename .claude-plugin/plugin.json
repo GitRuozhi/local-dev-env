@@ -1,0 +1,11 @@
+{
+  "name": "local-dev-env",
+  "version": "1.0.0",
+  "description": "Token-efficient per-machine dev environment snapshot across projects, plus a zero-dependency, privacy-safe Windows hardware & Storage Spaces JSON probe.",
+  "author": {
+    "name": "GitRuozhi",
+    "url": "https://github.com/GitRuozhi"
+  },
+  "repository": "https://github.com/GitRuozhi/local-dev-env",
+  "license": "MIT"
+}
