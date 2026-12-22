@@ -1,8 +1,8 @@
 {
   "name": "local-dev-env",
   "displayName": "Local Dev Environment",
-  "version": "1.0.0",
-  "description": "Token-efficient per-machine dev environment snapshot (<2 KB always-on baseline + on-demand DEV_ENVIRONMENT.md) with a zero-dependency, privacy-safe Windows hardware & Storage Spaces JSON probe.",
+  "version": "1.1.0",
+  "description": "Cross-platform (Windows/macOS/Linux) AI agent skill & plugin: inspects both software toolchains and hardware to maintain a token-efficient (<2 KB) local environment baseline across projects, with privacy-safe defaults.",
   "author": {
     "name": "GitRuozhi",
     "url": "https://github.com/GitRuozhi"
