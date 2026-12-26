@@ -4,7 +4,7 @@
 
 **Cross-platform (`Windows` / `macOS` / `Linux`) AI Agent Skill & Plugin that inspects both software toolchains and hardware to keep a tiny (`< 2 KB`) per-machine baseline across all projects — zero redundant probing, privacy-safe by default.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)](#what-it-inspects)
 [![Read-Only](https://img.shields.io/badge/safety-read--only-success.svg)](#privacy--safety)
 
@@ -61,4 +61,4 @@ Emits one valid JSON object to stdout (`Hardware` includes `ComputerSystem`, `Op
 
 ## Contributing
 
-MIT licensed. PRs from humans and AI agents welcome — especially a zero-dependency `scripts/hardware-probe.sh` for macOS/Linux matching the same privacy-safe JSON schema.
+Licensed under [MITNC-1.1](LICENSE). PRs from humans and AI agents welcome — especially a zero-dependency `scripts/hardware-probe.sh` for macOS/Linux matching the same privacy-safe JSON schema.

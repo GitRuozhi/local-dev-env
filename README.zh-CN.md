@@ -53,4 +53,4 @@ powershell -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .\sc
 - **只读 + 默认脱敏**：不改动系统与磁盘，不在工作区产生临时文件，敏感标识默认隐藏。
 - **多机隔离**：主机名变化自动重采，刷新时保留手动避坑条目。
 
-[MIT 协议](LICENSE)开源，欢迎开发者与 AI Agent 提交 PR（特别欢迎补充同结构 macOS/Linux `scripts/hardware-probe.sh`）。
+采用 [MITNC-1.1 协议](LICENSE)，欢迎开发者与 AI Agent 提交 PR（特别欢迎补充同结构 macOS/Linux `scripts/hardware-probe.sh`）。
